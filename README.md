@@ -1,2 +1,2 @@
-# inventory-sales-management-system
-Interactive full-stack inventory and sales management platform using Python, Flask, SQL, REST APIs, HTML, CSS and JavaScript.
+# Inventory and Sales Management
+Python 3.10+, Flask, SQLite, HTML/CSS/JS. Run `python -m venv .venv`, activate it (Windows PowerShell: `.venv\Scripts\Activate.ps1`), then `pip install -r requirements.txt` and `python app.py`. Open http://127.0.0.1:5000. Database is initialized automatically. Add a product with price in paise (10000 = ₹100), stock 10, then record a sale of 2. Expected stock 8 and revenue ₹200. Edit or delete products using the table. Products with sales history cannot be deleted. Customer selection uses a seeded demo customer. Parameterized SQL, foreign keys, atomic stock updates and indexed sales relationships are implemented. Dashboard updates after each action. No authentication, production hosting or measured latency; local demo only. SQLite selected for easy installation.
